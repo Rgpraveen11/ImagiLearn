@@ -1,0 +1,122 @@
+Create an interesting system for teaching Education domain-related concepts to young learners. The user chooses 3 domain-specific terms from the list below, and the LLM generates a story using those terms. The user also enters the required word count and genre as inputs to the LLM.
+
+- Pedagogy  
+- Andragogy  
+- Heutagogy  
+- Curriculum  
+- Syllabus  
+- Learning outcomes  
+- Bloom’s taxonomy  
+- Formative assessment  
+- Summative assessment  
+- Diagnostic assessment  
+- Competency-based education  
+- Outcome-based education  
+- Differentiated instruction  
+- Inclusive education  
+- Special education  
+- Individualised Education Program (IEP)  
+- Universal Design for Learning (UDL)  
+- Constructivism  
+- Behaviorism  
+- Cognitivism  
+- Experiential learning  
+- Inquiry-based learning  
+- Project-based learning (PBL)  
+- Problem-based learning  
+- Blended learning  
+- Flipped classroom  
+- Active learning  
+- Collaborative learning  
+- Peer instruction  
+- Scaffolding  
+- Zone of Proximal Development (ZPD)  
+- Metacognition  
+- Self-regulated learning  
+- Learning styles  
+- Multiple intelligences  
+- Educational psychology  
+- Instructional design  
+- ADDIE model  
+- Backward design  
+- Lesson planning  
+- Microteaching  
+- Classroom management  
+- Student engagement  
+- Academic rigour  
+- Learning analytics  
+- Educational data mining  
+- Adaptive learning  
+- Personalised learning  
+- Learning management system (LMS)  
+- Massive Open Online Course (MOOC)  
+- Open Educational Resources (OER)  
+- Digital literacy  
+- Information literacy  
+- Media literacy  
+- Assessment rubric  
+- Standardised testing  
+- Norm-referenced assessment  
+- Criterion-referenced assessment  
+- Item response theory (IRT)  
+- Psychometrics  
+- Reliability (assessment)  
+- Validity (assessment)  
+- Accreditation  
+- Credentialing  
+- Certification  
+- Degree program  
+- Credit system  
+- Semester system  
+- Continuous and Comprehensive Evaluation (CCE)  
+- National Curriculum Framework (NCF)  
+- Education policy  
+- Pedagogical content knowledge (PCK)  
+- Technological Pedagogical Content Knowledge (TPACK)  
+- Teacher training  
+- Professional development  
+- Reflective practice  
+- Action research  
+- Educational equity  
+- Access to education  
+- Dropout rate  
+- Gross Enrollment Ratio (GER)  
+- Student retention  
+- Academic achievement  
+- Learning gap  
+- Remedial education  
+- Gifted education  
+- Early childhood education (ECE)  
+- Primary education  
+- Secondary education  
+- Higher education  
+- Vocational education  
+- Technical education  
+- STEM education  
+- STEAM education  
+- Distance education  
+- Online learning  
+- Hybrid learning  
+- E-learning  
+- Gamification in education  
+- Educational technology (EdTech)  
+- Virtual classroom  
+- Augmented reality (AR) in education  
+- Virtual reality (VR) in education  
+- Simulation-based learning  
+- Learning pathways  
+- Competency mapping  
+- Portfolio assessment  
+- Capstone project  
+- Academic advising  
+- Student-centred learning  
+- Teacher-centred instruction  
+- Hidden curriculum  
+- Social-emotional learning (SEL)  
+- Cultural responsiveness  
+- Multilingual education  
+- Bilingual education  
+- Literacy development  
+- Numeracy skills  
+- Critical thinking  
+- Higher-order thinking skills (HOTS)
